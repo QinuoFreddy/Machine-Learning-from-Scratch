@@ -1,0 +1,4 @@
+algorithm,metric,numpy,sklearn,mean_abs_prediction_gap
+KNN,accuracy_score,0.65,0.65,0.0
+Linear,mean_absolute_error,0.194618,0.194618,0.0
+Logistic,accuracy_score,0.71,0.71,0.0
